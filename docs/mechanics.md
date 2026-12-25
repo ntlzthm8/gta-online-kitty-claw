@@ -25,7 +25,9 @@ The matching data archives define these default RNG range parameters:
 
 ## Physics
 
-The initial coordinate of Wasabi is at or beyond the nominal movement limits, even before the model-specific offset is considered. Its live physical position can change. Community reports suggest that repositioning the cabinet and re-entering the arcade can resolve physics issues. In our gameplay session, the toys initially did not react to contact; after repositioning and re-entering, they did, and three plushies were subsequently won.
+The initial coordinate of Wasabi is at or beyond the nominal movement limits, even before the model-specific offset is considered. Its live physical position can change. Community reports suggest that repositioning the cabinet and re-entering the arcade can resolve physics issues. In our gameplay session, the toys initially did not react to contact; after repositioning and re-entering, they did, and eight distinct plushie types were subsequently won using the targeted script.
+
+The nominal travel durations are estimates, not guaranteed effective input durations. During Wasabi testing, the tester reported that manual control reached farther than the published timing preset. A local experiment with W and D held for 6 s each reached both physical stops and improved alignment. This does not extend the game's geometric travel limits or establish a valid grab distance, and a Wasabi win has not yet been confirmed. The published script retains its original timing caps pending validation.
 
 ## Sources
 
