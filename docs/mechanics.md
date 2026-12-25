@@ -6,7 +6,7 @@ The targeting approach was derived from public third-party decompilation referen
 
 The cabinet's movement logic has a nominal speed of approximately 0.15 game units/s, scaled by the game time step. Forward travel begins near Y = −0.097 and ends near Y = 0.54; rightward travel begins near X = −0.29 and ends near X = 0.29. This gives approximate nominal maximum durations of 4.25 s (W) and 3.87 s (D). Frame timing and physical state may change the observed result.
 
-For each plushie, the initial placement and a model-specific grab offset were used to estimate W/D durations. Edge targets are clamped to the reachable travel range. The result is a starting point, not a measured live world position.
+For each plushie, the initial placement and a model-specific grab offset were used to estimate W/D durations. For an edge target, holding the input longer than the nominal travel duration can ensure that the claw reaches its physical stop. The result is a starting point, not a measured live world position.
 
 ## Win conditions
 
@@ -25,9 +25,9 @@ The matching data archives define these default RNG range parameters:
 
 ## Physics
 
-The initial coordinate of Wasabi is at or beyond the nominal movement limits, even before the model-specific offset is considered. Its live physical position can change. Community reports suggest that repositioning the cabinet and re-entering the arcade can resolve physics issues. In our gameplay session, the toys initially did not react to contact; after repositioning and re-entering, they did, and eight distinct plushie types were subsequently won using the targeted script.
+The initial coordinate of Wasabi is at or beyond the nominal movement limits, even before the model-specific offset is considered. Its live physical position can change. Community reports suggest that repositioning the cabinet and re-entering the arcade can resolve physics issues. In our gameplay session, the toys initially did not react to contact; after repositioning and re-entering, they did, and all nine distinct plushie types were subsequently won using the targeted script.
 
-The nominal travel durations are estimates, not guaranteed effective input durations. During Wasabi testing, the tester reported that manual control reached farther than the published timing preset. A local experiment with W and D held for 6 s each reached both physical stops and improved alignment. This does not extend the game's geometric travel limits or establish a valid grab distance, and a Wasabi win has not yet been confirmed. The published script retains its original timing caps pending validation.
+The nominal travel durations are estimates, not guaranteed effective input durations. During Wasabi testing, the tester reported that manual control reached farther than the published timing preset. A local experiment with W and D held for 6 s each reached both physical stops and improved alignment. The tester then won Wasabi after roughly 142 further attempts (542 total). This does not extend the game's geometric travel limits or imply that each attempt passed the distance check. The released Wasabi preset and input-duration caps now allow 6 s per axis; the other target presets are unchanged.
 
 ## Sources
 
