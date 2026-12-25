@@ -13,17 +13,17 @@ Status as of December 26, 2026. Counts were reported by the tester and are not a
 | Smokey | 2347 / 333 | Center, then 3×3 | 153 | Unlocked on local scan |
 | Grindy | 4136 / 267 | Center | 57 | Unlocked |
 | Princess Robot Bubblegum | 4250 / 2000 | Center and other attempts; winning mode not recorded | 337 | Unlocked |
-| Shiny Wasabi Kitty | 4250 / 3867 | Center and 3×3 | 400+ | Not yet confirmed |
+| Shiny Wasabi Kitty | 6000 / 6000 | Full travel; earlier center and scan | 542 | Unlocked; ~142 after timing correction |
 | Master Hentai | 3162 / 3267 | Center | 217 | Unlocked |
 
-**Confirmed distinct unlocks: 8/9; approximately 960 reported submissions across the eight successful targets.** Wasabi attempts are excluded. These totals include unsuccessful attempts on the successful targets and are not counts of valid RNG rolls.
+**Confirmed distinct unlocks: 9/9; approximately 1,502 reported submissions across all nine targets.** These totals include unsuccessful attempts on the successful targets and are not counts of valid RNG rolls.
 
 ## Target-specific observations
 
 - Poopie: the claw appeared to contact Master Hentai while aiming at Poopie #4. Poopie was subsequently unlocked; the displayed cumulative Sent counter was 69. The exact winning attempt and mode are unknown. The alternate Poopie B preset was not independently validated.
 - Smokey: 120 center attempts were unsuccessful. A switch to the 3×3 scan produced the unlock around the 32nd scan attempt; the reported overall total was 153.
 - Princess Robot Bubblegum: at an earlier checkpoint there were 205 attempts, including 150 in center mode. The reported final total was 337.
-- Wasabi: after 400+ attempts in center and scan modes, manual control appeared to reach farther than the automation. In a local experiment, holding W and D for 6000 ms each reached the physical stops and improved alignment. A win is not yet confirmed. The published script still clamps timings to 4350/3950 ms; the longer durations are experimental, not released defaults.
+- Wasabi: after 400+ attempts in center and scan modes, manual control appeared to reach farther than the automation. In a local experiment, holding W and D for 6000 ms each reached the physical stops and improved alignment. The tester subsequently reported a Wasabi clothing and arcade item unlock and a total of 542 attempts, estimating about 142 after the timing correction. The script now uses 6000/6000 ms as the default Wasabi preset and permits those durations in calibration. The split is approximate and no individual attempt log was exported.
 
 ## Lessons
 
@@ -34,6 +34,6 @@ Status as of December 26, 2026. Counts were reported by the tester and are not a
 - Do not interpret wiggle animations or the CSV sequence counter as proof of a valid RNG roll.
 - These results are one person's gameplay observations, not a controlled statistical estimate of the win probability.
 
-## Next tests
+## Completion and next steps
 
-Verify the remaining Wasabi target with the longer edge-hold experiment before changing the released preset. Consider optional visual win detection later. No automatic win detection or background mode is currently implemented.
+All nine distinct plushie types are confirmed unlocked. Consider optional visual win detection later. No automatic win detection or background mode is currently implemented.
