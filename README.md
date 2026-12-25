@@ -37,20 +37,26 @@ The script starts only when the foreground window belongs to a supported GTA V e
 
 ## Target presets
 
-These are starting estimates, not universal guaranteed positions. The three marked as tested have produced actual unlocks in our session.
+These are starting estimates, not universal guaranteed positions. Eight of the nine distinct plushie types have now been unlocked in gameplay using the targeted script. These are nominal presets; see the test log for mode and count details.
 
 | F9 ID | Plushie | W (ms) | D (ms) | Status |
 | ---: | --- | ---: | ---: | --- |
 | 1 | Humpy | 453 | 2067 | Won, local scan |
 | 2 | Muffy | 261 | 3533 | Won, center |
 | 3 | Saki | 1748 | 3867 | Won, center |
-| 4 | Poopie A | 1783 | 2333 | Pending |
-| 5 | Smokey | 2347 | 333 | Pending |
-| 6 | Grindy | 4136 | 267 | Pending |
-| 7 | Princess Robot Bubblegum | 4250 | 2000 | Pending |
-| 8 | Shiny Wasabi Kitty (edge) | 4250 | 3867 | Pending |
-| 9 | Master Hentai | 3162 | 3267 | Pending |
+| 4 | Poopie A | 1783 | 2333 | Won; mode not recorded |
+| 5 | Smokey | 2347 | 333 | Won, local scan |
+| 6 | Grindy | 4136 | 267 | Won, center |
+| 7 | Princess Robot Bubblegum | 4250 | 2000 | Won; final mode not recorded |
+| 8 | Shiny Wasabi Kitty (edge) | 4250 | 3867 | In testing; see edge note |
+| 9 | Master Hentai | 3162 | 3267 | Won, center |
 | 10 | Poopie B | 2916 | 1533 | Alternate position |
+
+## Gameplay results
+
+**8/9 distinct plushie types unlocked.** Approximately 960 reported submissions across the eight successful targets (including unsuccessful attempts on those targets); Wasabi attempts are excluded. This is one tester's reported gameplay data, not a measured drop rate. See the [complete test log](docs/testing.md).
+
+For Wasabi, the tester observed that the published nominal durations could stop short of the manually reachable corner. A separate local experiment with W/D held for 6000 ms each reached both stops and improved alignment, but a win has not yet been confirmed. The published script still clamps the timings to 4350/3950 ms, so the 6000/6000 experiment requires a local modification; it is not a released preset.
 
 ## Operating modes
 
@@ -84,6 +90,6 @@ The counter is not a verified in-game attempt or win counter. Victory detection 
 - No automatic win detection.
 - No background operation or anti-cheat bypass.
 - Actual win rates can vary with live game tunables, and physics may shift toy positions.
-- Only three distinct plushie unlocks have been confirmed so far; the rest of the presets remain unvalidated.
+- Eight distinct plushie unlocks have been confirmed; Wasabi remains unvalidated and the alternate Poopie position has not been independently validated.
 
 See [mechanics](docs/mechanics.md) and [testing](docs/testing.md) for the reasoning and observed results.
