@@ -3,7 +3,7 @@
 SendMode("Event")
 SetKeyDelay(-1, -1)
 
-; Estimated initial coordinates from game data, not live measurements.
+; Estimated initial coordinates from game data, plus a gameplay-tested Wasabi edge hold.
 ; Each entry: name, W milliseconds, D milliseconds.
 targets := [
     ["Humpy (01)", 453, 2067],
@@ -13,7 +13,7 @@ targets := [
     ["Smokey (05)", 2347, 333],
     ["Grindy (06)", 4136, 267],
     ["Princess Robot Bubblegum (07)", 4250, 2000],
-    ["Shiny Wasabi Kitty (08; edge)", 4250, 3867],
+    ["Shiny Wasabi Kitty (08; edge)", 6000, 6000],
     ["Master Hentai (09)", 3162, 3267],
     ["Poopie B (04)", 2916, 1533]
 ]
@@ -24,8 +24,9 @@ axisWait := 350
 resultWait := 18000
 batchLimit := 50
 offsetStep := 75
-wLimit := 4350
-dLimit := 3950
+; Longer holds allow the edge target to reach the physical stops.
+wLimit := 6000
+dLimit := 6000
 ; Local search: center, then 8 surrounding points.
 offsets := [[0,0], [-1,0], [1,0], [0,-1], [0,1],
             [-1,-1], [-1,1], [1,-1], [1,1]]
