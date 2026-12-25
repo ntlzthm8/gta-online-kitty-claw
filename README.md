@@ -37,7 +37,7 @@ The script starts only when the foreground window belongs to a supported GTA V e
 
 ## Target presets
 
-These are starting estimates, not universal guaranteed positions. Eight of the nine distinct plushie types have now been unlocked in gameplay using the targeted script. These are nominal presets; see the test log for mode and count details.
+These are starting estimates, not universal guaranteed positions. All nine distinct plushie types have now been unlocked in gameplay using the targeted script. These are nominal presets; see the test log for mode and count details.
 
 | F9 ID | Plushie | W (ms) | D (ms) | Status |
 | ---: | --- | ---: | ---: | --- |
@@ -48,15 +48,15 @@ These are starting estimates, not universal guaranteed positions. Eight of the n
 | 5 | Smokey | 2347 | 333 | Won, local scan |
 | 6 | Grindy | 4136 | 267 | Won, center |
 | 7 | Princess Robot Bubblegum | 4250 | 2000 | Won; final mode not recorded |
-| 8 | Shiny Wasabi Kitty (edge) | 4250 | 3867 | In testing; see edge note |
+| 8 | Shiny Wasabi Kitty (edge) | 6000 | 6000 | Won, full travel |
 | 9 | Master Hentai | 3162 | 3267 | Won, center |
 | 10 | Poopie B | 2916 | 1533 | Alternate position |
 
 ## Gameplay results
 
-**8/9 distinct plushie types unlocked.** Approximately 960 reported submissions across the eight successful targets (including unsuccessful attempts on those targets); Wasabi attempts are excluded. This is one tester's reported gameplay data, not a measured drop rate. See the [complete test log](docs/testing.md).
+**9/9 distinct plushie types unlocked.** Approximately 1,502 reported submissions across all nine targets, including unsuccessful attempts. This is one tester's reported gameplay data, not a measured drop rate. See the [complete test log](docs/testing.md).
 
-For Wasabi, the tester observed that the published nominal durations could stop short of the manually reachable corner. A separate local experiment with W/D held for 6000 ms each reached both stops and improved alignment, but a win has not yet been confirmed. The published script still clamps the timings to 4350/3950 ms, so the 6000/6000 experiment requires a local modification; it is not a released preset.
+For Wasabi, the tester observed that the published nominal durations could stop short of the manually reachable corner. Holding W/D for 6000 ms each reached both stops and improved alignment. The tester then won Wasabi after approximately 142 further attempts, 542 total. The released preset and calibration limits now support 6000 ms per axis. Use center mode for this target. If upgrading with an existing `KittyClaw.ini`, select target 8 and use F11 to set `6000,6000` if an earlier calibration is saved.
 
 ## Operating modes
 
@@ -72,7 +72,7 @@ The claw moves forward (W), then right (D), then descends (Enter). The script al
 | Toy never moves when touched | Relocate cabinet to the first slot near the restroom; leave and re-enter the arcade, then make one test attempt. |
 | Claw misses the toy | With F11, adjust W/D by 25–100 ms and test with F5. |
 | Toy wiggles but does not drop | Contact does not guarantee a valid RNG roll. Repeat the attempt or try the local scan. |
-| Shiny Wasabi Kitty is difficult to reach | Its initial position is near or beyond the nominal travel limits. Physical displacement may be necessary. |
+| Shiny Wasabi Kitty is difficult to reach | Use the 6000/6000 ms preset in center mode; verify both physical stops. Its initial position may still require physical displacement. |
 | Script stops when switching applications | Intended behavior: the game must stay in focus. |
 | F6 does not start | Confirm GTA V is foreground and its process is GTA5.exe or GTA5_Enhanced.exe. |
 
@@ -90,6 +90,6 @@ The counter is not a verified in-game attempt or win counter. Victory detection 
 - No automatic win detection.
 - No background operation or anti-cheat bypass.
 - Actual win rates can vary with live game tunables, and physics may shift toy positions.
-- Eight distinct plushie unlocks have been confirmed; Wasabi remains unvalidated and the alternate Poopie position has not been independently validated.
+- All nine distinct plushie unlocks have been confirmed in one tester's gameplay; the alternate Poopie position has not been independently validated.
 
 See [mechanics](docs/mechanics.md) and [testing](docs/testing.md) for the reasoning and observed results.
